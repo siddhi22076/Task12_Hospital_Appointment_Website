@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8fbfc;
+    color: #263746;
+}
+
+/* Navbar */
+header {
+    background: white;
+    padding: 18px 8%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #087f8c;
+    font-size: 28px;
+}
+
+.logo span {
+    color: #263746;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #263746;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #087f8c;
+}
+
+.nav-btn, .main-btn {
+    background: #087f8c;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 65px 8%;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.tagline, .section-heading p {
+    color: #087f8c;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.tagline) {
+    color: #687985;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-image img {
+    width: 390px;
+    border-radius: 12px;
+}
+
+/* Common Section */
+.services, .doctors, .appointment {
+    padding: 65px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+}
+
+/* Services */
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 28px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+    color: #087f8c;
+}
+
+.service-card p {
+    color: #687985;
+    line-height: 1.6;
+}
+
+/* Doctors */
+.doctors {
+    background: #edf6f7;
+}
+
+.doctor-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.doctor-card {
+    background: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.doctor-card img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.doctor-card h3 {
+    margin-bottom: 8px;
+}
+
+.doctor-card p {
+    color: #087f8c;
+    margin-bottom: 18px;
+}
+
+.doctor-card button {
+    background: #087f8c;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Appointment */
+.appointment form {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.appointment input, .appointment select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5e0e3;
+    border-radius: 5px;
+    outline: none;
+}
+
+.appointment input:focus, .appointment select:focus {
+    border-color: #087f8c;
+}
+
+.appointment form button {
+    grid-column: span 2;
+    background: #087f8c;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.appointment button:hover, .doctor-card button:hover,
+.nav-btn:hover, .main-btn:hover {
+    background: #05636d;
+}
+
+#message {
+    text-align: center;
+    margin-top: 20px;
+    color: #087f8c;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #173b46;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 2;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-image img {
+        width: 300px;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        width: 100%;
+    }
+
+    .service-container, .doctor-container {
+        grid-template-columns: 1fr;
+    }
+
+    .appointment form {
+        grid-template-columns: 1fr;
+    }
+
+    .appointment form button {
+        grid-column: span 1;
+    }
+}
